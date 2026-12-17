@@ -457,7 +457,7 @@ int main(void)
     create_task(task_body, 20, TICK_PERIOD * 2);
     create_task(task_body, 30, TICK_PERIOD * 9);
 
-    // U가 1에 가까운 비배수 집합
+    // U가 1에 가까운 비배수 집합 (U = 1/5 + 3/9 + 5/17 + 4/26 = 약 0.981)
     // create_task(task_body, 5, TICK_PERIOD * 1);
     // create_task(task_body, 9, TICK_PERIOD * 3);
     // create_task(task_body, 17, TICK_PERIOD * 5);

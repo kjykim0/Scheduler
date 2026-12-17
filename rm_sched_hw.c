@@ -457,11 +457,11 @@ int main(void)
     create_task(task_body, 20, TICK_PERIOD * 2);
     create_task(task_body, 30, TICK_PERIOD * 9);
 
-    // //집합B
+    // U가 1에 가까운 비배수 집합
     // create_task(task_body, 5, TICK_PERIOD * 1);
-    // create_task(task_body, 10, TICK_PERIOD * 3);
-    // create_task(task_body, 20, TICK_PERIOD * 5);
-    // create_task(task_body, 40, TICK_PERIOD * 8);
+    // create_task(task_body, 9, TICK_PERIOD * 3);
+    // create_task(task_body, 17, TICK_PERIOD * 5);
+    // create_task(task_body, 26, TICK_PERIOD * 4);
 
     put_str("SCHEDULER START\n");
     start_scheduler();
